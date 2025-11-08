@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Static Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background-color: #004aad;
+      color: white;
+      padding: 20px 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    button {
+      background-color: #004aad;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #00367d;
+    }
+
+    footer {
+      background-color: #222;
+      color: #ccc;
+      padding: 15px 0;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Static Website</h1>
+  </header>
+
+  <section>
+    <p>This website is hosted on <strong>Amazon S3</strong> using static website hosting.</p>
+    <p>Click the button below to see a cool message!</p>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message" style="margin-top:20px; font-size:18px; color:#004aad;"></p>
+  </section>
+
+  <footer>
+    © 2025 My Static Website | Hosted on AWS S3
+  </footer>
+
+  <script>
+    function showMessage() {
+      const message = document.getElementById('message');
+      message.textContent = "🎉 Hello from your S3-hosted website!";
+    }
+  </script>
+</body>
+</html>
